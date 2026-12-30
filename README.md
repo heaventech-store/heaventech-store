@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm Ahmad Zainur Rofikin</h1>
 <p align="center">
-  <b>IT Support & Infrastructure Engineer | Full-Stack & AI Developer</b>
+  <b>IT Support & Infrastructure Engineer | Full-Stack | AI Integration& Automation</b>
 </p>
 
 <p align="center">
