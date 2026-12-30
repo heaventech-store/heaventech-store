@@ -56,3 +56,7 @@ I work at **PT CPB (Cipta Panel Buana)** in **Batang, Central Java**, focusing o
 - 📩 **Email:** [heaventech1000@gmail.com](mailto:heaventech1000@gmail.com)
 - 🌐 **Portfolio:** [heaventech.cloud](https://heaventech.cloud)
 - 📍 **Location:** Batang, Jawa Tengah, Indonesia
+
+</p>
+---
+> 🧭 *"From keeping systems running to building what comes next."*
