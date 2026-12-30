@@ -94,7 +94,7 @@ I work at **PT CPB (Cipta Panel Buana)** in **Batang, Central Java**, focusing o
 
 ### 📫 Contact
 - 📩 **Email:** [heaventech1000@gmail.com](mailto:heaventech1000@gmail.com)
-- 🌐 **Portfolio:** [zainurrofikin.vercwl.app](https://zainurrofikin.vercel.app)
+- 🌐 **Portfolio:** [zainurrofikin.vercel.app](https://zainurrofikin.vercel.app)
 - 📍 **Location:** Batang, Jawa Tengah, Indonesia
 
 </p>
