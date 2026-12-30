@@ -58,5 +58,8 @@ I work at **PT CPB (Cipta Panel Buana)** in **Batang, Central Java**, focusing o
 - 📍 **Location:** Batang, Jawa Tengah, Indonesia
 
 </p>
+
 ---
+
+
 > 🧭 *"From keeping systems running to building what comes next."*
